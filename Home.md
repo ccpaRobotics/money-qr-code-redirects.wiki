@@ -2,7 +2,7 @@ This repository is owned by ccpaRobotics so that CCPA maintains ownership of mon
 
 These pages are associated with the initial launch of the currency:
 
-1. * https://ccparobotics.github.io/money-qr-code-redirects/black-panthers.html
-1. * https://ccparobotics.github.io/money-qr-code-redirects/huerta.html
-1. * https://ccparobotics.github.io/money-qr-code-redirects/star.html
-1. * https://ccparobotics.github.io/money-qr-code-redirects/waorani.html
+1. https://ccparobotics.github.io/money-qr-code-redirects/black-panthers.html
+1. https://ccparobotics.github.io/money-qr-code-redirects/huerta.html
+1. https://ccparobotics.github.io/money-qr-code-redirects/star.html
+1. https://ccparobotics.github.io/money-qr-code-redirects/waorani.html
