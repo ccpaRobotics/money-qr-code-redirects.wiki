@@ -8,7 +8,11 @@ CCPA dollars are physical dollars printed on durable Tyvek paper. They can be aw
 
 1. CCPA Dollars are transferable. If you are awarded a dollar, you may give it to another person.
 1. CCPA Dollars may not be mixed with other currency at on-campus stores. (If you use CCPA dollars, you must pay using only CCPA dollars.)
-1. CCPA Dollars may be redeemed only during normal open hours at these on-campus stores: M1 (Brassey Store), Shop 2B (Owens Store); and 110 (Robles Store).
+1. CCPA Dollars may be redeemed only during normal open hours at these on-campus stores: 
+
+| Location | Store | Hours |
+| --- | --- | --- |
+| M1 Classroom (Mx. Brassey)<br>*Main Building, next to FRC* | H.S. Robotics Store | Mon-Thu:<br>• 12:30-1:00 PM - *D3 Lunch*<br>• 3:30-4:00 PM - *After school*<br>Fridays:<br>• 12:30-1:00 PM - *After school* |
 
 ## What do CCPA Dollars look like?
 
