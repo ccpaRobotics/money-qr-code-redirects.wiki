@@ -14,6 +14,8 @@ CCPA dollars are physical dollars printed on durable Tyvek paper. They can be aw
 
 **Visual designs:**
 
+<img src="https://github.com/ccpaRobotics/money-qr-code-redirects/blob/main/ccpa-dollars-mockup-2025-03-front.jpg?raw=true" width="30%"> <img src="https://github.com/ccpaRobotics/money-qr-code-redirects/blob/main/ccpa-dollars-mockup-2025-03-back.jpg?raw=true" width="30%">
+
 Images of the 2025 edition of CCPA dollars pictured in this form; this edition includes 4 unique bills:
 * Black Panthers (featuring Huey Newton) bill
 * Waorani People (featuring Nemonte Nenquimo) bill
